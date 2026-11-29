@@ -51,6 +51,174 @@ export function decodeXmlBytes(input) {
     return new TextDecoder('utf-8').decode(bytes);
 }
 
+async function inflateRawBytes(compressedBytes) {
+    if (typeof globalThis.DecompressionStream !== 'function') {
+        throw new Error('Seu navegador não suporta descompressão ZIP nativa. Extraia o arquivo .xml manualmente.');
+    }
+    const stream = new Blob([compressedBytes]).stream().pipeThrough(new DecompressionStream('deflate-raw'));
+    const buffer = await new Response(stream).arrayBuffer();
+    return new Uint8Array(buffer);
+}
+
+/**
+ * Extrai o conteúdo XML de um arquivo .zip exportado do Lattes 100% no navegador.
+ * Também detecta quando o CNPq entrega um XML puro (ou XML de erro) com extensão .zip.
+ */
+export async function extractXmlFromZipBytes(input) {
+    const bytes = input instanceof Uint8Array ? input : new Uint8Array(input);
+
+    // Verifica se o arquivo começa com assinatura ZIP ("PK\x03\x04")
+    const isZip =
+        bytes.length >= 4 &&
+        bytes[0] === 0x50 &&
+        bytes[1] === 0x4b &&
+        bytes[2] === 0x03 &&
+        bytes[3] === 0x04;
+
+    if (!isZip) {
+        const text = decodeXmlBytes(bytes);
+        if (/<MENSAGEM\b/i.test(text) && /<ERRO\b/i.test(text)) {
+            throw new Error(
+                'O arquivo baixado do CNPq contém uma mensagem de erro (sessão expirada ou falha na exportação XML). Tente exportar novamente ou envie o PDF / cole o texto do Lattes.'
+            );
+        }
+        if (/<CURRICULO-VITAE\b/i.test(text)) {
+            return text;
+        }
+        throw new Error(
+            'O arquivo .zip não é um arquivo compactado válido. Tente enviar o PDF do Lattes ou colar o texto do currículo.'
+        );
+    }
+
+    const view = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength);
+
+    // Localiza End of Central Directory (EOCD: 0x06054b50)
+    let eocdOffset = -1;
+    const minOffset = Math.max(0, bytes.length - 65557);
+    for (let i = bytes.length - 22; i >= minOffset; i -= 1) {
+        if (view.getUint32(i, true) === 0x06054b50) {
+            eocdOffset = i;
+            break;
+        }
+    }
+    if (eocdOffset === -1) {
+        throw new Error('Arquivo ZIP corrompido ou incompleto.');
+    }
+
+    const cdCount = view.getUint16(eocdOffset + 10, true);
+    let cdOffset = view.getUint32(eocdOffset + 16, true);
+
+    for (let i = 0; i < cdCount; i += 1) {
+        if (cdOffset + 46 > bytes.length || view.getUint32(cdOffset, true) !== 0x02014b50) {
+            break;
+        }
+        const compressionMethod = view.getUint16(cdOffset + 10, true);
+        const compressedSize = view.getUint32(cdOffset + 20, true);
+        const fileNameLen = view.getUint16(cdOffset + 28, true);
+        const extraLen = view.getUint16(cdOffset + 30, true);
+        const commentLen = view.getUint16(cdOffset + 32, true);
+        const localHeaderOffset = view.getUint32(cdOffset + 42, true);
+
+        const fileName = new TextDecoder('utf-8').decode(
+            bytes.subarray(cdOffset + 46, cdOffset + 46 + fileNameLen)
+        );
+
+        if (fileName.toLowerCase().endsWith('.xml')) {
+            const localNameLen = view.getUint16(localHeaderOffset + 26, true);
+            const localExtraLen = view.getUint16(localHeaderOffset + 28, true);
+            const dataStart = localHeaderOffset + 30 + localNameLen + localExtraLen;
+            const rawSlice = bytes.subarray(dataStart, dataStart + compressedSize);
+
+            let xmlBytes;
+            if (compressionMethod === 0) {
+                xmlBytes = rawSlice;
+            } else if (compressionMethod === 8) {
+                xmlBytes = await inflateRawBytes(rawSlice);
+            } else {
+                throw new Error(`Método de compressão ZIP não suportado (${compressionMethod}).`);
+            }
+            return decodeXmlBytes(xmlBytes);
+        }
+
+        cdOffset += 46 + fileNameLen + extraLen + commentLen;
+    }
+
+    throw new Error('Nenhum arquivo .xml foi encontrado dentro do ZIP enviado.');
+}
+
+function scrubPersonalData(text) {
+    return text
+        .replace(/\b\d{3}\.?\d{3}\.?\d{3}-?\d{2}\b/g, ' ')
+        .replace(/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g, ' ')
+        .replace(/https?:\/\/\S+/gi, ' ');
+}
+
+/**
+ * Extrai perfil acadêmico efêmero a partir de texto copiado da página pública do Lattes
+ * ou texto extraído localmente de um PDF do Lattes.
+ */
+export function parseLattesText(rawText, source = 'lattes_text') {
+    if (typeof rawText !== 'string' || rawText.trim().length < 15) {
+        throw new Error('O texto informado está vazio ou muito curto para análise.');
+    }
+
+    const sanitized = scrubPersonalData(rawText);
+    const normFull = normalizeText(sanitized);
+
+    let titulacao = '';
+    if (/\b(pos[-\s]?doutorado|doutorado)\b/.test(normFull)) {
+        titulacao = 'doutorado';
+    } else if (/\bmestrado\b/.test(normFull)) {
+        titulacao = 'mestrado';
+    } else if (/\bespecializacao\b/.test(normFull)) {
+        titulacao = 'especializacao';
+    } else if (/\bgraduacao\b/.test(normFull)) {
+        titulacao = 'graduacao';
+    } else if (/\bensino medio\b/.test(normFull)) {
+        titulacao = 'ensino_medio';
+    }
+
+    const areasSet = new Set();
+    const areaRegex =
+        /(?:Grande\s+[áa]rea|[ÁA]rea|Sub[áa]rea|Especialidade)\s*:\s*([^/\n.;|]{3,80})/gi;
+    let m;
+    while ((m = areaRegex.exec(sanitized)) !== null) {
+        const cleaned = m[1].trim().replace(/\s+/g, ' ');
+        if (cleaned.length >= 3) areasSet.add(cleaned);
+    }
+
+    const keywordsSet = new Set();
+    const kwRegex = /Palavras[-\s]chave\s*:\s*([^\n.]{3,200})/gi;
+    while ((m = kwRegex.exec(sanitized)) !== null) {
+        for (const item of m[1].split(/[;,]+/)) {
+            const cleaned = item.trim();
+            if (cleaned.length >= 3) keywordsSet.add(cleaned);
+        }
+    }
+
+    // Frequência dos termos mais relevantes do currículo (evita ruído, sem guardar texto bruto pessoal)
+    const freq = new Map();
+    for (const token of tokenize(sanitized)) {
+        freq.set(token, (freq.get(token) || 0) + 1);
+    }
+    const topTokens = [...freq.entries()]
+        .sort((a, b) => b[1] - a[1])
+        .slice(0, 35)
+        .map(([tok]) => tok);
+
+    for (const tok of topTokens) {
+        keywordsSet.add(tok);
+    }
+
+    return {
+        source,
+        titulacao,
+        publicoAlvo: '',
+        areas: [...areasSet],
+        palavrasChave: [...keywordsSet],
+    };
+}
+
 function decodeXmlEntities(str) {
     if (typeof str !== 'string') return '';
     return str

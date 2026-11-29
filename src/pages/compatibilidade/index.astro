@@ -59,28 +59,55 @@ const openEditais = allEditais
             </div>
 
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-10">
-                <!-- Modo 1: Upload XML Lattes -->
-                <section class="glass p-6 sm:p-8 rounded-2xl border border-primary-200 dark:border-white/10 space-y-4">
-                    <h2 class="text-xl font-bold text-primary-900 dark:text-white">
-                        1. Enviar XML do Currículo Lattes
-                    </h2>
-                    <p class="text-sm text-primary-600 dark:text-primary-400">
-                        No portal do CNPq (Lattes), clique em <strong>Exportar → XML</strong>, extraia o arquivo <code class="px-1 py-0.5 rounded bg-primary-100 dark:bg-primary-800 font-mono text-xs">.xml</code> do ZIP baixado e selecione-o abaixo.
-                    </p>
+                <!-- Modo 1: Upload PDF, ZIP ou XML do Lattes -->
+                <section class="glass p-6 sm:p-8 rounded-2xl border border-primary-200 dark:border-white/10 space-y-5">
+                    <div class="space-y-2">
+                        <h2 class="text-xl font-bold text-primary-900 dark:text-white">
+                            1. Enviar Currículo Lattes (PDF, ZIP ou XML)
+                        </h2>
+                        <p class="text-sm text-primary-600 dark:text-primary-400">
+                            Aceita o <strong>PDF</strong> baixado da página pública do Lattes ou o arquivo <strong>.zip / .xml</strong> exportado logado no CNPq (não precisa descompactar).
+                        </p>
+                    </div>
                     <div>
                         <label
                             for="lattes-file-input"
                             class="block text-sm font-semibold text-primary-900 dark:text-white mb-2"
                         >
-                            Arquivo XML do Lattes (máx. 20 MB)
+                            Arquivo do Lattes (.pdf, .zip ou .xml — máx. 20 MB)
                         </label>
                         <input
                             id="lattes-file-input"
                             type="file"
-                            accept=".xml,text/xml,application/xml"
+                            accept=".pdf,.xml,.zip,application/pdf,text/xml,application/xml,application/zip"
                             data-testid="lattes-file-input"
                             class="block w-full text-sm text-primary-700 dark:text-primary-200 file:mr-4 file:py-2.5 file:px-4 file:rounded-xl file:border-0 file:text-sm file:font-semibold file:bg-cta-600 file:text-white hover:file:bg-cta-700 file:cursor-pointer cursor-pointer rounded-xl border border-primary-300 dark:border-primary-700 bg-white dark:bg-slate-900 p-2 focus:outline-none focus-visible:ring-2 focus-visible:ring-cta-500"
                         />
+                    </div>
+
+                    <div class="border-t border-primary-200 dark:border-white/10 pt-4">
+                        <form id="lattes-text-form" data-testid="lattes-text-form" class="space-y-3" novalidate>
+                            <label
+                                for="lattes-text-input"
+                                class="block text-sm font-semibold text-primary-900 dark:text-white"
+                            >
+                                Ou cole o texto da página pública do seu Lattes
+                            </label>
+                            <textarea
+                                id="lattes-text-input"
+                                data-testid="lattes-text-input"
+                                rows="3"
+                                placeholder="Abra o link público do seu Lattes, pressione Ctrl+A, Ctrl+C e cole aqui..."
+                                class="w-full rounded-xl border border-primary-300 dark:border-primary-700 bg-white dark:bg-slate-900 px-3.5 py-2.5 text-sm text-primary-900 dark:text-white placeholder:text-primary-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-cta-500"
+                            ></textarea>
+                            <button
+                                type="submit"
+                                data-testid="lattes-text-submit"
+                                class="inline-flex items-center justify-center rounded-xl border border-cta-600 text-cta-700 dark:text-cta-300 hover:bg-cta-600 hover:text-white font-semibold text-sm px-5 py-2 transition-colors cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-cta-500"
+                            >
+                                Analisar texto colado
+                            </button>
+                        </form>
                     </div>
                 </section>
 
@@ -211,19 +238,42 @@ const openEditais = allEditais
 ></script>
 
 <script>
+    import * as pdfjsLib from "pdfjs-dist";
+    import pdfWorkerUrl from "pdfjs-dist/build/pdf.worker.min.mjs?url";
     import {
         TITULACAO_LABELS,
         buildManualProfile,
         decodeXmlBytes,
+        extractXmlFromZipBytes,
+        parseLattesText,
         parseLattesXml,
         rankEditais,
     } from "../../utils/lattesMatcher.js";
+
+    pdfjsLib.GlobalWorkerOptions.workerSrc = pdfWorkerUrl;
+
+    async function extractTextFromPdfBuffer(buffer: ArrayBuffer): Promise<string> {
+        const loadingTask = pdfjsLib.getDocument({ data: new Uint8Array(buffer) });
+        const pdf = await loadingTask.promise;
+        const pageTexts: string[] = [];
+        for (let pageNum = 1; pageNum <= pdf.numPages; pageNum += 1) {
+            const page = await pdf.getPage(pageNum);
+            const content = await page.getTextContent();
+            const text = content.items
+                .map((item) => ("str" in item ? item.str : ""))
+                .join(" ");
+            pageTexts.push(text);
+        }
+        return pageTexts.join("\n");
+    }
 
     const MAX_FILE_BYTES = 20 * 1024 * 1024;
     const catalogEl = document.getElementById("open-editais-catalog");
     const openEditais = catalogEl ? JSON.parse(catalogEl.textContent || "[]") : [];
 
     const fileInput = document.getElementById("lattes-file-input") as HTMLInputElement | null;
+    const textForm = document.getElementById("lattes-text-form") as HTMLFormElement | null;
+    const textInput = document.getElementById("lattes-text-input") as HTMLTextAreaElement | null;
     const manualForm = document.getElementById("manual-form") as HTMLFormElement | null;
     const titulacaoInput = document.getElementById("manual-titulacao") as HTMLSelectElement | null;
     const publicoInput = document.getElementById("manual-publico") as HTMLSelectElement | null;
@@ -256,10 +306,13 @@ const openEditais = allEditais
 
         const title = document.createElement("h2");
         title.className = "text-sm font-bold uppercase tracking-wider text-primary-900 dark:text-white mb-2";
-        title.textContent =
-            profile.source === "lattes_xml"
-                ? "Perfil extraído localmente do XML do Lattes"
-                : "Perfil informado manualmente";
+        const sourceLabels: Record<string, string> = {
+            lattes_xml: "Perfil extraído localmente do XML do Lattes",
+            lattes_pdf: "Perfil extraído localmente do PDF do Lattes",
+            lattes_text: "Perfil extraído localmente do texto colado do Lattes",
+            manual: "Perfil informado manualmente",
+        };
+        title.textContent = sourceLabels[profile.source] || "Perfil analisado localmente";
         resumoBox.appendChild(title);
 
         const details = document.createElement("p");
@@ -360,8 +413,13 @@ const openEditais = allEditais
         const file = fileInput.files?.[0];
         if (!file) return;
 
-        if (!file.name.toLowerCase().endsWith(".xml")) {
-            showError("Selecione um arquivo com extensão .xml (extraia o .xml caso tenha baixado um .zip do CNPq).");
+        const lowerName = file.name.toLowerCase();
+        const isPdf = lowerName.endsWith(".pdf");
+        const isZip = lowerName.endsWith(".zip");
+        const isXml = lowerName.endsWith(".xml");
+
+        if (!isPdf && !isZip && !isXml) {
+            showError("Selecione um arquivo .pdf, .zip ou .xml do Currículo Lattes.");
             return;
         }
         if (file.size > MAX_FILE_BYTES) {
@@ -371,13 +429,37 @@ const openEditais = allEditais
 
         try {
             const buffer = await file.arrayBuffer();
-            const xmlText = decodeXmlBytes(buffer);
-            const profile = parseLattesXml(xmlText);
+            let profile;
+            if (isPdf) {
+                const pdfText = await extractTextFromPdfBuffer(buffer);
+                profile = parseLattesText(pdfText, "lattes_pdf");
+            } else if (isZip) {
+                const xmlText = await extractXmlFromZipBytes(buffer);
+                profile = parseLattesXml(xmlText);
+            } else {
+                const xmlText = decodeXmlBytes(buffer);
+                profile = parseLattesXml(xmlText);
+            }
             renderProfileSummary(profile);
             renderResults(rankEditais(profile, openEditais));
         } catch (err) {
-            const msg = err instanceof Error ? err.message : "Erro ao ler o arquivo XML.";
+            const msg = err instanceof Error ? err.message : "Erro ao processar o arquivo enviado.";
             showError(msg);
+        }
+    });
+
+    textForm?.addEventListener("submit", (event) => {
+        event.preventDefault();
+        clearError();
+        const raw = textInput?.value || "";
+        try {
+            const profile = parseLattesText(raw, "lattes_text");
+            renderProfileSummary(profile);
+            renderResults(rankEditais(profile, openEditais));
+        } catch (err) {
+            const msg = err instanceof Error ? err.message : "Erro ao analisar o texto informado.";
+            showError(msg);
+            textInput?.focus();
         }
     });
 
