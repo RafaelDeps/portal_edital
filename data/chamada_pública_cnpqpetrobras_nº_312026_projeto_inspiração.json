@@ -1,0 +1,118 @@
+{
+    "nome": "CHAMADA PÚBLICA CNPQ/PETROBRAS Nº 31/2026 PROJETO INSPIRAÇÃO",
+    "descrição": "Apoiar instituições interessadas em integrar o Projeto InspirAÇÃO por meio da concessão de bolsas de Apoio Técnico em Extensão no País (ATP-B) a jovens negras estudantes do ensino médio, visando ampliar o acesso à cultura científica, estimular a formação para a indústria de energia e fomentar a equidade na ciência.",
+    "orgão_fomento": "CNPQ",
+    "categoria": "extensão",
+    "status": "aberto",
+    "data_abertura": "2026-10-26",
+    "data_encerramento": "2026-12-08",
+    "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamada-publica-cnpq-N-31-2026",
+    "cronograma": [
+        {
+            "evento": "Abertura das inscrições",
+            "data": "2026-10-26"
+        },
+        {
+            "evento": "Prazo para envio de propostas",
+            "data": "2026-12-08"
+        },
+        {
+            "evento": "Data de publicação",
+            "data": "2026-10-26"
+        },
+        {
+            "evento": "Lançamento da Chamada no Diário Oficial da União e na página do CNPq na internet",
+            "data": "2026-10-26"
+        },
+        {
+            "evento": "Prazo final para impugnação da Chamada",
+            "data": "10 dias corridos após o lançamento da Chamada"
+        },
+        {
+            "evento": "Data limite para submissão das propostas",
+            "data": "2026-12-08"
+        },
+        {
+            "evento": "Julgamento das propostas",
+            "data": "2027-01-01"
+        },
+        {
+            "evento": "Divulgação do resultado preliminar do julgamento",
+            "data": "2027-01-01"
+        },
+        {
+            "evento": "Prazo final para interposição de recurso administrativo",
+            "data": "10 dias corridos após a divulgação do resultado preliminar"
+        },
+        {
+            "evento": "Divulgação do resultado final",
+            "data": "2027-02-01"
+        },
+        {
+            "evento": "Início da Implementação das bolsas",
+            "data": "2027-03-01"
+        }
+    ],
+    "tags": [
+        "Projeto InspirAÇÃO",
+        "Extensão no País",
+        "Ensino Médio",
+        "Inclusão Social",
+        "Petrobras",
+        "CNPq",
+        "cnpq",
+        "chamada pública"
+    ],
+    "anexos": [
+        {
+            "titulo": "Chamada",
+            "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamadapublica31_2026_CNPq_Petrobras_projetoinspirAO_2825317.pdf",
+            "tipo": "pdf"
+        },
+        {
+            "titulo": "Anexo I - Formulário de Proposta Institucional",
+            "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/Anexo_I_chamada_312026_2830333.xls",
+            "tipo": "xls"
+        },
+        {
+            "titulo": "Anexo II - Documento de indicação do Representante Institucional nomeado pelo(a) Pró- Reitor(a) de Extensão ou cargo equivalente da IES/ICT",
+            "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/Anexo_II_Chamada31_2026_2828156.docx",
+            "tipo": "docx"
+        },
+        {
+            "titulo": "Anexo III - Lista de",
+            "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/Anexo_III___Territorios_Atualizado_2830358._.xls",
+            "tipo": "xls"
+        },
+        {
+            "titulo": "FAQ",
+            "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/FAQ_chamada31_2026_2830387.pdf",
+            "tipo": "pdf"
+        }
+    ],
+    "modalidade": "",
+    "publico_alvo": [
+        "pesquisador",
+        "docente",
+        "ict"
+    ],
+    "ambito_geografico": "nacional",
+    "valor_estimado": null,
+    "trl_exigido": "",
+    "fonte_key": "cnpq",
+    "chamadas": [],
+    "proxima_etapa": {
+        "evento": "Prazo para envio de propostas",
+        "data": "2026-12-08"
+    },
+    "elegibilidade": {
+        "titulacao_minima": "",
+        "areas_conhecimento": [
+            "Ciências Exatas e da Terra",
+            "Engenharias",
+            "Ciências Sociais Aplicadas",
+            "Ciências Humanas"
+        ],
+        "requisitos_resumo": "Ser Pró-Reitor/a de Extensão ou indicado por ela em IES/ICT com vínculo formal, com currículo Lattes atualizado e sem inadimplência com o CNPq ou Administração Pública."
+    }
+}

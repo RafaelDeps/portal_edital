@@ -1,0 +1,103 @@
+{
+    "nome": "CHAMADA PÚBLICA MCTI/CNPQ CISB SAAB AB Nº 37/2026",
+    "descrição": "Selecionar candidatos para desenvolver parte de suas pesquisas doutorais ou projeto de pós-doutorado na Suécia em áreas de pesquisa definidas consensualmente entre o CNPq, o CISB e a SAAB AB, visando apoiar bolsistas de Pós-doutorado no exterior (PDE) e Doutorado-sanduíche no exterior (SWE).",
+    "orgão_fomento": "CNPQ",
+    "categoria": "pesquisa",
+    "status": "aberto",
+    "data_abertura": "2026-11-11",
+    "data_encerramento": "2027-03-12",
+    "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-37-2026/chamada-publica-cnpq-N-37-2026",
+    "cronograma": [
+        {
+            "evento": "Abertura das inscrições",
+            "data": "2026-11-11"
+        },
+        {
+            "evento": "Prazo para envio de propostas",
+            "data": "2027-03-12"
+        },
+        {
+            "evento": "Data de publicação",
+            "data": "2026-11-11"
+        },
+        {
+            "evento": "Lançamento da Chamada no Diário Oficial da União e na página do CNPq",
+            "data": "2026-11-11"
+        },
+        {
+            "evento": "Prazo para impugnação da Chamada",
+            "data": "2026-11-23"
+        },
+        {
+            "evento": "Data limite para submissão das propostas",
+            "data": "2027-03-12"
+        },
+        {
+            "evento": "Início do período de julgamento",
+            "data": "2027-03-01"
+        },
+        {
+            "evento": "Encerramento do período de julgamento",
+            "data": "2027-05-31"
+        },
+        {
+            "evento": "Divulgação do resultado preliminar do julgamento",
+            "data": "2027-06-01"
+        },
+        {
+            "evento": "Prazo final para interposição de recurso administrativo",
+            "data": "2027-06-11"
+        },
+        {
+            "evento": "Divulgação da decisão",
+            "data": "2027-07-01"
+        },
+        {
+            "evento": "Início da implementação das bolsas",
+            "data": "2027-08-01"
+        },
+        {
+            "evento": "Início das atividades no país estrangeiro",
+            "data": "2028-01-01"
+        }
+    ],
+    "tags": [
+        "doutorado-sanduíche",
+        "pós-doutorado",
+        "suécia",
+        "engenharia aeronáutica",
+        "defesa",
+        "inovação",
+        "cnpq",
+        "chamada pública"
+    ],
+    "anexos": [
+        {
+            "titulo": "Chamada",
+            "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-37-2026/chamadapublica372026_2829991.pdf",
+            "tipo": "pdf"
+        }
+    ],
+    "modalidade": "",
+    "publico_alvo": [
+        "pos_graduando",
+        "pesquisador"
+    ],
+    "ambito_geografico": "nacional",
+    "valor_estimado": null,
+    "trl_exigido": "",
+    "fonte_key": "cnpq",
+    "chamadas": [],
+    "proxima_etapa": {
+        "evento": "Início do período de julgamento",
+        "data": "2027-03-01"
+    },
+    "elegibilidade": {
+        "titulacao_minima": "mestrado",
+        "areas_conhecimento": [
+            "Ciências Exatas e da Terra",
+            "Engenharias"
+        ],
+        "requisitos_resumo": "Ser brasileiro ou estrangeiro com visto permanente, possuir currículo Lattes atualizado, e estar cursando doutorado no Brasil (para sanduíche) ou possuir título de doutor (para pós-doutorado)."
+    }
+}

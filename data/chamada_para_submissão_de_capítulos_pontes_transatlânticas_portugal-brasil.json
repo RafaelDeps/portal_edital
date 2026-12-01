@@ -1,0 +1,140 @@
+{
+    "nome": "CHAMADA PARA SUBMISSÃO DE CAPÍTULOS: PONTES TRANSATLÂNTICAS PORTUGAL-BRASIL",
+    "descrição": "A presente chamada tem por objeto a submissão, avaliação e publicação de capítulos para compor a obra coletiva “Pontes Transatlânticas Portugal-Brasil: experiências, desafios e oportunidades educacionais dos Institutos Politécnicos Superiores e das Instituições da Rede Federal de Educação Profissional, Científica e Tecnológica”, promovendo o diálogo e o intercâmbio de conhecimentos entre Brasil e Portugal.",
+    "orgão_fomento": "CONIF",
+    "categoria": "pesquisa",
+    "status": "aberto",
+    "data_abertura": "2026-11-25",
+    "data_encerramento": "2026-12-18",
+    "link": "https://portal.conif.org.br/editais/2026/edital-10-submissao-de-capitulos",
+    "cronograma": [
+        {
+            "evento": "Publicação do edital",
+            "data": "2026-11-25"
+        },
+        {
+            "evento": "Indicação pelas instituições da modalidade de seleção dos capítulos - editores associados",
+            "data": "2026-11-30"
+        },
+        {
+            "evento": "Início da submissão dos capítulos",
+            "data": "2026-11-25",
+            "chamada": "1ª chamada"
+        },
+        {
+            "evento": "Encerramento da submissão dos capítulos",
+            "data": "2026-12-18",
+            "chamada": "1ª chamada"
+        },
+        {
+            "evento": "Início da submissão dos capítulos",
+            "data": "2027-01-11",
+            "chamada": "2ª chamada"
+        },
+        {
+            "evento": "Encerramento da submissão dos capítulos",
+            "data": "2027-01-26",
+            "chamada": "2ª chamada"
+        },
+        {
+            "evento": "Início da avaliação dos capítulos",
+            "data": "2027-01-11"
+        },
+        {
+            "evento": "Encerramento da avaliação dos capítulos",
+            "data": "2027-03-24"
+        },
+        {
+            "evento": "Início da consolidação dos pareceres e definição da versão preliminar",
+            "data": "2027-03-25"
+        },
+        {
+            "evento": "Encerramento da consolidação dos pareceres e definição da versão preliminar",
+            "data": "2027-04-01"
+        },
+        {
+            "evento": "Início do recesso de fim de ano",
+            "data": "2026-12-19"
+        },
+        {
+            "evento": "Encerramento do recesso de fim de ano",
+            "data": "2027-01-10"
+        },
+        {
+            "evento": "Início dos ajustes finais pelos(as) autores(as)",
+            "data": "2027-04-02"
+        },
+        {
+            "evento": "Encerramento dos ajustes finais pelos(as) autores(as)",
+            "data": "2027-05-02"
+        },
+        {
+            "evento": "Início da diagramação, revisão final e preparação editorial",
+            "data": "2027-05-03"
+        },
+        {
+            "evento": "Encerramento da diagramação, revisão final e preparação editorial",
+            "data": "2027-06-20"
+        },
+        {
+            "evento": "Publicação e lançamento da obra",
+            "data": "2027-07-01"
+        }
+    ],
+    "tags": [
+        "cooperação internacional",
+        "educação profissional",
+        "ensino superior",
+        "publicação de capítulos",
+        "Brasil-Portugal",
+        "conif",
+        "2026"
+    ],
+    "anexos": [
+        {
+            "titulo": "EDITAL CONIF/DIRINTER Nº 10/2026 - Submissão de Capítulos - Pontes Transatlânticas Portugal-Brasil",
+            "link": "https://portal.conif.org.br/images/Editais/2026/11_Novembro/_edital-10_6_submisso-finaldocx.pdf",
+            "tipo": "anexo"
+        }
+    ],
+    "modalidade": "",
+    "publico_alvo": [
+        "pesquisador",
+        "docente"
+    ],
+    "ambito_geografico": "nacional",
+    "valor_estimado": null,
+    "trl_exigido": "",
+    "fonte_key": "conif",
+    "chamadas": [
+        {
+            "nome": "1ª chamada",
+            "abertura": "2026-11-25",
+            "encerramento": "2026-12-18"
+        },
+        {
+            "nome": "2ª chamada",
+            "abertura": "2027-01-11",
+            "encerramento": "2027-01-26"
+        }
+    ],
+    "proxima_etapa": {
+        "evento": "Encerramento da submissão dos capítulos",
+        "data": "2026-12-18"
+    },
+    "elegibilidade": {
+        "titulacao_minima": "",
+        "areas_conhecimento": [
+            "Ciências Exatas e da Terra",
+            "Ciências Biológicas",
+            "Engenharias",
+            "Ciências da Saúde",
+            "Ciências Agrárias",
+            "Ciências Sociais Aplicadas",
+            "Ciências Humanas",
+            "Linguística, Letras e Artes",
+            "Multidisciplinar"
+        ],
+        "requisitos_resumo": "Ser servidor das instituições convidadas da Rede Federal de Educação Profissional, Científica e Tecnológica do Brasil ou associadas ao CCISP em Portugal, com indicação institucional de um capítulo inédito."
+    }
+}

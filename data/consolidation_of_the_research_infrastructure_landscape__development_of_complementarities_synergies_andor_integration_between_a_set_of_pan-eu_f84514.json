@@ -1,0 +1,56 @@
+{
+    "nome": "CONSOLIDATION OF THE RESEARCH INFRASTRUCTURE LANDSCAPE – DEVELOPMENT OF COMPLEMENTARITIES, SYNERGIES AND/OR INTEGRATION BETWEEN A SET OF PAN-EUROPEAN RESEARCH INFRASTRUCTURES",
+    "descrição": "Chamada: Research Infrastructures 2027. Área: Horizon Europe (HORIZON); Excellent Science; Research infrastructures. Identificador da chamada no Funding & Tenders Portal: HORIZON-INFRA-2027-DEV-01-02.",
+    "orgão_fomento": "HORIZON EUROPE",
+    "categoria": "pesquisa",
+    "status": "aberto",
+    "data_abertura": "2027-03-09",
+    "data_encerramento": "2027-06-15",
+    "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-INFRA-2027-DEV-01-02",
+    "cronograma": [
+        {
+            "evento": "Abertura das inscrições",
+            "data": "2027-03-09"
+        },
+        {
+            "evento": "Prazo para envio de propostas",
+            "data": "2027-06-15"
+        }
+    ],
+    "tags": [
+        "horizon europe",
+        "internacional",
+        "Horizon Europe (HORIZON)",
+        "Excellent Science",
+        "Research infrastructures"
+    ],
+    "anexos": [],
+    "modalidade": "",
+    "publico_alvo": [
+        "pesquisador"
+    ],
+    "ambito_geografico": "internacional",
+    "valor_estimado": null,
+    "trl_exigido": "",
+    "fonte_key": "horizon",
+    "chamadas": [],
+    "proxima_etapa": {
+        "evento": "Abertura das inscrições",
+        "data": "2027-03-09"
+    },
+    "elegibilidade": {
+        "titulacao_minima": "",
+        "areas_conhecimento": [
+            "Ciências Exatas e da Terra",
+            "Ciências Biológicas",
+            "Engenharias",
+            "Ciências da Saúde",
+            "Ciências Agrárias",
+            "Ciências Sociais Aplicadas",
+            "Ciências Humanas",
+            "Linguística, Letras e Artes",
+            "Multidisciplinar"
+        ],
+        "requisitos_resumo": "Consulte os requisitos específicos para entidades legais estabelecidas em Estados Membros ou países associados ao Horizon Europe."
+    }
+}

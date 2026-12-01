@@ -1,0 +1,58 @@
+{
+    "nome": "ENERGY EFFICIENCY AND SUSTAINABILITY OF AI DATA PROCESSING IN DATA CENTRES (IA)",
+    "descrição": "Chamada: DIGITAL. Área: Horizon Europe (HORIZON); Global Challenges and European Industrial Competitiveness; Digital, Industry and Space; Artificial Intelligence and Robotics; Advanced Computing and Big Data. Identificador da chamada no Funding & Tenders Portal: HORIZON-CL4-2027-04-DATA-09.",
+    "orgão_fomento": "HORIZON EUROPE",
+    "categoria": "pesquisa",
+    "status": "aberto",
+    "data_abertura": "2026-11-17",
+    "data_encerramento": "2027-03-18",
+    "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-04-DATA-09",
+    "cronograma": [
+        {
+            "evento": "Abertura das inscrições",
+            "data": "2026-11-17"
+        },
+        {
+            "evento": "Prazo para envio de propostas",
+            "data": "2027-03-18"
+        }
+    ],
+    "tags": [
+        "horizon europe",
+        "internacional",
+        "Horizon Europe (HORIZON)",
+        "Global Challenges and European Industrial Competitiveness",
+        "Digital, Industry and Space",
+        "Artificial Intelligence and Robotics",
+        "Advanced Computing and Big Data",
+        "Computer sciences, information science and bioinformatics"
+    ],
+    "anexos": [
+        {
+            "titulo": "HORIZON Innovation Actions",
+            "link": "https://ec.europa.eu/research/participants/submission/manage/screen/submission/create-draft/47654?topic=HORIZON-CL4-2027-04-DATA-09",
+            "tipo": "link"
+        }
+    ],
+    "modalidade": "",
+    "publico_alvo": [
+        "pesquisador"
+    ],
+    "ambito_geografico": "internacional",
+    "valor_estimado": null,
+    "trl_exigido": "",
+    "fonte_key": "horizon",
+    "chamadas": [],
+    "proxima_etapa": {
+        "evento": "Prazo para envio de propostas",
+        "data": "2027-03-18"
+    },
+    "elegibilidade": {
+        "titulacao_minima": "",
+        "areas_conhecimento": [
+            "Ciências Exatas e da Terra",
+            "Engenharias"
+        ],
+        "requisitos_resumo": "Atender aos critérios gerais de participação do programa Horizon Europe para projetos de P&D em inteligência artificial e data centers."
+    }
+}

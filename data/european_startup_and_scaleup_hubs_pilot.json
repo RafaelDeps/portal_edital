@@ -1,0 +1,70 @@
+{
+    "nome": "EUROPEAN STARTUP AND SCALEUP HUBS PILOT",
+    "descrição": "Chamada: Interconnected Innovation Ecosystems (2027.2). Área: Horizon Europe (HORIZON); Innovative Europe; European innovation ecosystems. Identificador da chamada no Funding & Tenders Portal: HORIZON-EIE-2027-02-CONNECT-01.",
+    "orgão_fomento": "HORIZON EUROPE",
+    "categoria": "pesquisa",
+    "status": "aberto",
+    "data_abertura": "2026-10-06",
+    "data_encerramento": "2027-01-05",
+    "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIE-2027-02-CONNECT-01",
+    "cronograma": [
+        {
+            "evento": "Abertura das inscrições",
+            "data": "2026-10-06"
+        },
+        {
+            "evento": "Prazo para envio de propostas",
+            "data": "2027-01-05"
+        }
+    ],
+    "tags": [
+        "horizon europe",
+        "internacional",
+        "Horizon Europe (HORIZON)",
+        "Innovative Europe",
+        "European innovation ecosystems",
+        "Entrepreneurship",
+        "Incubator companies",
+        "Innovation support services",
+        "Internationalisation - Market access",
+        "Market-creating innovation",
+        "New business opportunities",
+        "Spin-off companies",
+        "Start-up companies"
+    ],
+    "anexos": [
+        {
+            "titulo": "HORIZON Programme Cofund Actions",
+            "link": "https://ec.europa.eu/research/participants/submission/manage/screen/submission/create-draft/46592?topic=HORIZON-EIE-2027-02-CONNECT-01",
+            "tipo": "link"
+        }
+    ],
+    "modalidade": "",
+    "publico_alvo": [
+        "pesquisador"
+    ],
+    "ambito_geografico": "internacional",
+    "valor_estimado": null,
+    "trl_exigido": "",
+    "fonte_key": "horizon",
+    "chamadas": [],
+    "proxima_etapa": {
+        "evento": "Prazo para envio de propostas",
+        "data": "2027-01-05"
+    },
+    "elegibilidade": {
+        "titulacao_minima": "",
+        "areas_conhecimento": [
+            "Ciências Exatas e da Terra",
+            "Ciências Biológicas",
+            "Engenharias",
+            "Ciências da Saúde",
+            "Ciências Agrárias",
+            "Ciências Sociais Aplicadas",
+            "Ciências Humanas",
+            "Linguística, Letras e Artes",
+            "Multidisciplinar"
+        ],
+        "requisitos_resumo": "Consulte o programa de fomento Europeu Horizon Europe para requisitos específicos de entidades proponentes."
+    }
+}

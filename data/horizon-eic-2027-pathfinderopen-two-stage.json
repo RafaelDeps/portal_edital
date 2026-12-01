@@ -1,0 +1,68 @@
+{
+    "nome": "HORIZON-EIC-2027-PATHFINDEROPEN-TWO-STAGE",
+    "descrição": "Chamada: EIC PATHFINDER 2027. Área: Innovative Europe; The European Innovation Council (EIC); Horizon Europe (HORIZON). Identificador da chamada no Funding & Tenders Portal: HORIZON-EIC-2027-PATHFINDEROPEN-two-stage.",
+    "orgão_fomento": "HORIZON EUROPE",
+    "categoria": "inovação",
+    "status": "aberto",
+    "data_abertura": "2026-11-25",
+    "data_encerramento": "2027-09-16",
+    "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIC-2027-PATHFINDEROPEN-two-stage",
+    "cronograma": [
+        {
+            "evento": "Abertura das inscrições",
+            "data": "2026-11-25"
+        },
+        {
+            "evento": "Prazo da fase 1",
+            "data": "2027-02-25"
+        },
+        {
+            "evento": "Prazo para envio de propostas",
+            "data": "2027-09-16"
+        }
+    ],
+    "tags": [
+        "horizon europe",
+        "internacional",
+        "Innovative Europe",
+        "eic",
+        "The European Innovation Council (EIC)",
+        "Horizon Europe (HORIZON)"
+    ],
+    "anexos": [
+        {
+            "titulo": "HORIZON EIC Grants",
+            "link": "https://ec.europa.eu/research/participants/submission/manage/screen/submission/create-draft/47710?topic=HORIZON-EIC-2027-PATHFINDEROPEN-two-stage",
+            "tipo": "link"
+        }
+    ],
+    "modalidade": "",
+    "publico_alvo": [
+        "pesquisador",
+        "empresa"
+    ],
+    "ambito_geografico": "internacional",
+    "valor_estimado": null,
+    "trl_exigido": "",
+    "fonte_key": "horizon",
+    "chamadas": [],
+    "proxima_etapa": {
+        "evento": "Prazo da fase 1",
+        "data": "2027-02-25"
+    },
+    "elegibilidade": {
+        "titulacao_minima": "",
+        "areas_conhecimento": [
+            "Ciências Exatas e da Terra",
+            "Ciências Biológicas",
+            "Engenharias",
+            "Ciências da Saúde",
+            "Ciências Agrárias",
+            "Ciências Sociais Aplicadas",
+            "Ciências Humanas",
+            "Linguística, Letras e Artes",
+            "Multidisciplinar"
+        ],
+        "requisitos_resumo": "Aberto a consórcios de pesquisa, universidades, institutos, PMEs e empresas para tecnologias futuras e emergentes."
+    }
+}

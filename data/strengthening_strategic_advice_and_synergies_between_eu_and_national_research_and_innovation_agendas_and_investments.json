@@ -1,0 +1,57 @@
+{
+    "nome": "STRENGTHENING STRATEGIC ADVICE AND SYNERGIES BETWEEN EU AND NATIONAL RESEARCH AND INNOVATION AGENDAS AND INVESTMENTS",
+    "descrição": "Chamada: Call 03 - single stage (2027). Área: Horizon Europe (HORIZON); Global Challenges and European Industrial Competitiveness; Food, Bioeconomy Natural Resources, Agriculture and Environment; Agriculture, Forestry and Rural Areas; Food Systems. Identificador da chamada no Funding & Tenders Portal: HORIZON-CL6-2027-03-GOVERNANCE-07.",
+    "orgão_fomento": "HORIZON EUROPE",
+    "categoria": "pesquisa",
+    "status": "aberto",
+    "data_abertura": "2027-02-04",
+    "data_encerramento": "2027-05-11",
+    "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-03-GOVERNANCE-07",
+    "cronograma": [
+        {
+            "evento": "Abertura das inscrições",
+            "data": "2027-02-04"
+        },
+        {
+            "evento": "Prazo para envio de propostas",
+            "data": "2027-05-11"
+        }
+    ],
+    "tags": [
+        "horizon europe",
+        "internacional",
+        "Horizon Europe (HORIZON)",
+        "Global Challenges and European Industrial Competitiveness",
+        "Food, Bioeconomy Natural Resources, Agriculture and Environment",
+        "Agriculture, Forestry and Rural Areas",
+        "Food Systems",
+        "Agriculture, Forestry, and Fisheries",
+        "Bioeconomy",
+        "Food sciences"
+    ],
+    "anexos": [],
+    "modalidade": "",
+    "publico_alvo": [
+        "pesquisador"
+    ],
+    "ambito_geografico": "internacional",
+    "valor_estimado": null,
+    "trl_exigido": "",
+    "fonte_key": "horizon",
+    "chamadas": [],
+    "proxima_etapa": {
+        "evento": "Abertura das inscrições",
+        "data": "2027-02-04"
+    },
+    "elegibilidade": {
+        "titulacao_minima": "",
+        "areas_conhecimento": [
+            "Ciências Exatas e da Terra",
+            "Ciências Biológicas",
+            "Engenharias",
+            "Ciências Agrárias",
+            "Ciências Sociais Aplicadas"
+        ],
+        "requisitos_resumo": "Atender aos critérios de participação do programa Horizon Europe para consórcios internacionais e entidades elegíveis."
+    }
+}

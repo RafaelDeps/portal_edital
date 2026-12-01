@@ -1,0 +1,56 @@
+{
+    "nome": "AI-POWERED FOODOME CHARACTERIZATION",
+    "descrição": "Chamada: Call 02 - single stage (2027). Área: Horizon Europe (HORIZON); Global Challenges and European Industrial Competitiveness; Food, Bioeconomy Natural Resources, Agriculture and Environment; Food Systems. Identificador da chamada no Funding & Tenders Portal: HORIZON-CL6-2027-02-FARM2FORK-08.",
+    "orgão_fomento": "HORIZON EUROPE",
+    "categoria": "pesquisa",
+    "status": "aberto",
+    "data_abertura": "2027-04-20",
+    "data_encerramento": "2027-09-23",
+    "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-02-FARM2FORK-08",
+    "cronograma": [
+        {
+            "evento": "Abertura das inscrições",
+            "data": "2027-04-20"
+        },
+        {
+            "evento": "Prazo para envio de propostas",
+            "data": "2027-09-23"
+        }
+    ],
+    "tags": [
+        "horizon europe",
+        "internacional",
+        "Horizon Europe (HORIZON)",
+        "Global Challenges and European Industrial Competitiveness",
+        "Food, Bioeconomy Natural Resources, Agriculture and Environment",
+        "Food Systems",
+        "Analytical chemistry",
+        "Applied and industrial chemistry",
+        "Artificial intelligence",
+        "Biochemical research methods",
+        "Biochemistry and molecular biology",
+        "Organic chemistry"
+    ],
+    "anexos": [],
+    "modalidade": "",
+    "publico_alvo": [
+        "pesquisador"
+    ],
+    "ambito_geografico": "internacional",
+    "valor_estimado": null,
+    "trl_exigido": "",
+    "fonte_key": "horizon",
+    "chamadas": [],
+    "proxima_etapa": {
+        "evento": "Abertura das inscrições",
+        "data": "2027-04-20"
+    },
+    "elegibilidade": {
+        "titulacao_minima": "",
+        "areas_conhecimento": [
+            "Ciências Biológicas",
+            "Ciências Agrárias"
+        ],
+        "requisitos_resumo": "Consulte as regras de participação do programa Horizon Europe no portal oficial."
+    }
+}

@@ -1,0 +1,68 @@
+{
+    "nome": "DEVELOPMENT OF MONOCLONAL ANTIBODIES TO PREVENT AND TREAT INFECTIONS FROM FILO-, NAIRO-, PHENUI-, PICORNA- AND TOGA VIRUSES",
+    "descrição": "Chamada: Cluster 1 - Health (Single stage - 2027/1). Área: Horizon Europe (HORIZON); Global Challenges and European Industrial Competitiveness; Health; Infectious Diseases, including poverty-related and neglected diseases. Identificador da chamada no Funding & Tenders Portal: HORIZON-HLTH-2027-01-DISEASE-07.",
+    "orgão_fomento": "HORIZON EUROPE",
+    "categoria": "pesquisa",
+    "status": "aberto",
+    "data_abertura": "2026-10-29",
+    "data_encerramento": "2027-02-17",
+    "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-01-DISEASE-07",
+    "cronograma": [
+        {
+            "evento": "Abertura das inscrições",
+            "data": "2026-10-29"
+        },
+        {
+            "evento": "Prazo para envio de propostas",
+            "data": "2027-02-17"
+        }
+    ],
+    "tags": [
+        "horizon europe",
+        "internacional",
+        "Horizon Europe (HORIZON)",
+        "Global Challenges and European Industrial Competitiveness",
+        "Health",
+        "Infectious Diseases, including poverty-related and neglected diseases",
+        "Chikingunya",
+        "Clinical development, Phase I",
+        "Clinical trials",
+        "Crimean Congo Haemorrhagic Fever",
+        "Disease control",
+        "Drug development, clinical phases",
+        "Emerging Epidemics",
+        "Epidemiology",
+        "Infectious diseases",
+        "Public health and epidemiology",
+        "Viral Haemorrhagic Fevers",
+        "Viruses"
+    ],
+    "anexos": [
+        {
+            "titulo": "HORIZON  Research and Innovation Actions",
+            "link": "https://ec.europa.eu/research/participants/submission/manage/screen/submission/create-draft/47201?topic=HORIZON-HLTH-2027-01-DISEASE-07",
+            "tipo": "link"
+        }
+    ],
+    "modalidade": "",
+    "publico_alvo": [
+        "pesquisador"
+    ],
+    "ambito_geografico": "internacional",
+    "valor_estimado": null,
+    "trl_exigido": "",
+    "fonte_key": "horizon",
+    "chamadas": [],
+    "proxima_etapa": {
+        "evento": "Prazo para envio de propostas",
+        "data": "2027-02-17"
+    },
+    "elegibilidade": {
+        "titulacao_minima": "doutorado",
+        "areas_conhecimento": [
+            "Ciências Biológicas",
+            "Ciências da Saúde"
+        ],
+        "requisitos_resumo": "Participação de pesquisadores e instituições em consórcio internacional para P&D em saúde."
+    }
+}

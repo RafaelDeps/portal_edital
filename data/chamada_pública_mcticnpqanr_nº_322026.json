@@ -1,0 +1,99 @@
+{
+    "nome": "CHAMADA PÚBLICA MCTI/CNPQ/ANR Nº 32/2026",
+    "descrição": "Selecionar até 4 (quatro) projetos conjuntos de pesquisa entre grupos brasileiros e franceses, que visem contribuir para o desenvolvimento científico, tecnológico e a inovação do país, nas áreas de Saúde/Uma Só Saúde (One Health) e Contínuo Digital (Digital Continuum): Computação de Alto Desempenho (HPC), Inteligência Artificial (IA) e Computação Quântica.",
+    "orgão_fomento": "CNPQ",
+    "categoria": "pesquisa",
+    "status": "aberto",
+    "data_abertura": "2026-09-03",
+    "data_encerramento": "2027-03-31",
+    "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/chamada-publica-cnpq-N-32-2026",
+    "cronograma": [
+        {
+            "evento": "Abertura das inscrições",
+            "data": "2026-09-03"
+        },
+        {
+            "evento": "Prazo para envio de propostas",
+            "data": "2027-03-31"
+        },
+        {
+            "evento": "Data de publicação",
+            "data": "2026-09-03"
+        },
+        {
+            "evento": "Lançamento da Chamada no Diário Oficial da União e na página do CNPq",
+            "data": "2026-09-03"
+        },
+        {
+            "evento": "Prazo para impugnação da Chamada",
+            "data": "2026-09-14"
+        },
+        {
+            "evento": "Data limite para submissão das propostas",
+            "data": "2027-03-31"
+        },
+        {
+            "evento": "Início de Período de Julgamento",
+            "data": "2027-04-01"
+        },
+        {
+            "evento": "Encerramento de Período de Julgamento",
+            "data": "2027-09-30"
+        },
+        {
+            "evento": "Divulgação do resultado do julgamento no Diário Oficial da União, por extrato, e na página do CNPq na internet",
+            "data": "2027-10-01"
+        },
+        {
+            "evento": "Prazo final para interposição de recurso administrativo",
+            "data": "10 dias corridos após divulgação do resultado preliminar"
+        },
+        {
+            "evento": "Divulgação da decisão no Diário Oficial da União, por extrato, e na página do CNPq na internet",
+            "data": "2027-10-01"
+        },
+        {
+            "evento": "Contratação das propostas aprovadas",
+            "data": "2028-01-01"
+        }
+    ],
+    "tags": [
+        "cooperação internacional",
+        "pesquisa científica",
+        "inteligência artificial",
+        "saúde",
+        "computação quântica",
+        "cnpq",
+        "chamada pública"
+    ],
+    "anexos": [
+        {
+            "titulo": "Chamada",
+            "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/ChamadaPblicaANR322026_2766435.pdf",
+            "tipo": "pdf"
+        }
+    ],
+    "modalidade": "",
+    "publico_alvo": [
+        "pesquisador",
+        "docente"
+    ],
+    "ambito_geografico": "nacional",
+    "valor_estimado": null,
+    "trl_exigido": "",
+    "fonte_key": "cnpq",
+    "chamadas": [],
+    "proxima_etapa": {
+        "evento": "Prazo para envio de propostas",
+        "data": "2027-03-31"
+    },
+    "elegibilidade": {
+        "titulacao_minima": "doutorado",
+        "areas_conhecimento": [
+            "Ciências Exatas e da Terra",
+            "Engenharias",
+            "Ciências da Saúde"
+        ],
+        "requisitos_resumo": "Possuir título de doutor, currículo Lattes atualizado e vínculo celetista ou estatutário com a instituição de execução do projeto."
+    }
+}
