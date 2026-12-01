@@ -1629,5 +1629,3452 @@
         ],
         "notificacoes_enviadas": [],
         "anunciado": true
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2026-01-BM-02": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-06"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-11-05"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2026-04-GOVERNANCE-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-08-25"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-11-26"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2026-03-OCEAN-02": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-02-04"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-CBE-2026-RIA-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-23"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-22"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2026-01-BM-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-06"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-11-05"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2026-02-CS-ECCC-03": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-03-03"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-15"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2026-09-D4-03": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-05"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-15"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIC-PATHFINDERCHALLENGES-01-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "inovação",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-07-22"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-10-28"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIC-2026-PATHFINDERCHALLENGES-01-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "inovação",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-07-22"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-10-28"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2026-01-CIRCBIO-03": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-17"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-17"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2026-01-BIODIV-05": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-17"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-17"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2026-01-CIRCBIO-02": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-17"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-17"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2026-01-CIRCBIO-07": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-17"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-17"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2026-01-HERITAGE-03": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-12"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-IHI-2026-13-two-stage-02": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-07-02"
+            },
+            {
+                "evento": "Prazo da fase 1",
+                "data": "2026-10-08"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2027-04-21"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2026-05-SOIL-02": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-02-04"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2026-02-CS-ECCC-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-03-03"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-15"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2026-01-HERITAGE-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-12"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2026-01-CIRCBIO-09": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-17"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-17"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-CBE-2026-IA-02": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-23"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-22"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-CBE-2026-IA-03": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-23"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-22"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2026-01-CIRCBIO-10": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-17"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-17"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2026-01-CIRCBIO-06": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-17"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-17"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2026-01-ZEROPOLLUTION-02": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-17"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-17"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-CBE-2026-IA-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-23"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-22"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIC-PATHFINDERCHALLENGES-01-02": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "inovação",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-07-22"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-10-28"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIC-2026-PATHFINDERCHALLENGES-01-02": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "inovação",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-07-22"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-10-28"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2026-01-BIODIV-06": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-17"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-17"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-CBE-2026-IAFlag-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-23"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-22"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2026-01-HERITAGE-02": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-12"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2026-02-CANCER-05": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-02-10"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-15"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2026-01-CLIMA-04": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-02-04"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2026-03-OCEAN-03": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-02-04"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-CHIPS-2026-3-RIA": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-07-07"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-16"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "finep::https://www.finep.gov.br/e/chamada-publica/222684/719676": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "inovação",
+        "cronograma": [
+            {
+                "evento": "Data de publicação",
+                "data": "2015-10-13"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "finep::https://www.finep.gov.br/e/chamada-publica/222684/747009": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "inovação",
+        "cronograma": [
+            {
+                "evento": "Data de publicação",
+                "data": "2024-01-31"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2026-01-DEMOCRACY-09": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-12"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2026-01-DRS-05": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-06"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-11-05"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2026-02-TRANSFO-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-12"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-10-13"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2026-01-TRANSFO-05": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-12"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2026-09-D2-04": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-05"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-15"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-CHIPS-2026-SDV-CSA": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-07-07"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-22"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2026-01-HERITAGE-05": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-12"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2026-01-FCT-04": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-06"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-11-05"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2026-SPACE-03-85": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-03-10"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-03"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-IHI-2026-13-two-stage-03": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-07-02"
+            },
+            {
+                "evento": "Prazo da fase 1",
+                "data": "2026-10-08"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2027-04-21"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIC-PATHFINDERCHALLENGES-01-03": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "inovação",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-07-22"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-10-28"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIC-2026-PATHFINDERCHALLENGES-01-03": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "inovação",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-07-22"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-10-28"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2026-01-SSRI-02": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-06"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-11-05"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2026-01-CIRCBIO-04": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-17"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-17"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2026-01-CLIMA-05": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-02-04"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2026-01-DRS-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-06"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-11-05"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-CBE-2026-RIA-03": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-23"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-22"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2026-01-ZEROPOLLUTION-03": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-17"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-17"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2026-01-BIODIV-02": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-17"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-17"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2026-02-CANCER-06": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-02-10"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-15"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2026-01-SSRI-04": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-06"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-11-05"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2026-01-DRS-03": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-06"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-11-05"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2026-01-DEMOCRACY-10": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-12"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2026-SPACE-03-31": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-03-10"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-03"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-CBE-2026-IAFlag-04": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-23"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-22"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2026-02-CANCER-04": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-02-10"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-15"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "prppg_ifes::https://sigpesq.ifes.edu.br/publico/Editais.aspx?cod=287": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "outros",
+        "cronograma": [
+            {
+                "evento": "início do período do edital",
+                "data": "2026-03-31"
+            },
+            {
+                "evento": "fim do período do edital",
+                "data": "2026-11-30"
+            },
+            {
+                "evento": "Lançamento do edital\t31/03/2026",
+                "data": "2026-03-30"
+            },
+            {
+                "evento": "Período de inscrição dos artigos originais para versão e tradução. Fluxo contínuo ou até que se atinja o valor máximo disponibilizado ao edital.",
+                "data": "2026-03-31"
+            },
+            {
+                "evento": "Período de avaliação das inscrições pelo Comitê Gestor do Edital. Fluxo contínuo ou até que se atinja o valor máximo disponibilizado ao edital.",
+                "data": "2026-04-01"
+            },
+            {
+                "evento": "Prestação de contas após a realização do serviço de versão e tradução de artigos - Fluxo contínuo, até 45 dias após a aprovação pelo Comitê Gestor do Edital",
+                "data": "2026-04-30"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "prppg_ifes::https://sigpesq.ifes.edu.br/publico/Editais.aspx?cod=285": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "início do período do edital",
+                "data": "2026-03-31"
+            },
+            {
+                "evento": "fim do período do edital",
+                "data": "2026-11-30"
+            },
+            {
+                "evento": "Lançamento do edital",
+                "data": "2026-03-30"
+            },
+            {
+                "evento": "Envio das inscrições pelo SIGPESq",
+                "data": "2026-03-31"
+            },
+            {
+                "evento": "Prestação de contas",
+                "data": "2026-04-01"
+            },
+            {
+                "evento": "Análise das solicitações recebidas - fluxo contínuo",
+                "data": "2026-04-01"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "fapes::https://fapes.es.gov.br/media/Editais/edital_fapes_30_2026_manutencao_de_equipamentos_06nov2026.pdf?v=1793994012000": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Publicação do edital",
+                "data": "2026-11-06"
+            },
+            {
+                "evento": "Início do envio da proposta e documentos via SigFapes",
+                "data": "2026-11-06"
+            },
+            {
+                "evento": "Prazo para envio de dúvidas a respeito do edital",
+                "data": "2026-11-26"
+            },
+            {
+                "evento": "Encerramento do envio da proposta e documentos via SigFapes",
+                "data": "2026-11-30"
+            },
+            {
+                "evento": "Divulgação do resultado preliminar da seleção",
+                "data": "2026-12-07"
+            },
+            {
+                "evento": "Prazo para recorrer",
+                "data": "5 dias úteis após o resultado preliminar de análise de mérito"
+            },
+            {
+                "evento": "Divulgação do resultado final da seleção",
+                "data": "2026-12-21"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "finep::https://www.finep.gov.br/e/chamada-publica/222684/749273": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "inovação",
+        "cronograma": [
+            {
+                "evento": "Data de publicação",
+                "data": "2024-07-10"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIC-2026-ACCELERATOR-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "inovação",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2025-11-06"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-12-17"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIC-2026-DEFENCE-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "inovação",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-06-30"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-10-28"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIC-2026-STEP": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "inovação",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2025-11-06"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-11-25"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIC-2026-TRANSITIONOPEN": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "inovação",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-22"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-16"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2026-01-DEMOCRACY-08": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-12"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2026-05-SOIL-03": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-02-04"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2026-04-CIT-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-02-04"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-10-08"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2026-10-D6-10": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-06-04"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-10-08"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-GH-EDCTP3-2026-03-DIGIT-02": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-01-14"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-02"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2026-01-FCT-05": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-06"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-11-05"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2026-02-CS-ECCC-02": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-03-03"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-15"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2026-01-BIODIV-04": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-17"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-17"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERC-2026-ADG": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-28"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-08-27"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERC-2026-PLUS": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-06-02"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-02"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERC-2026-POC": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-01-20"
+            },
+            {
+                "evento": "Prazo da fase 1",
+                "data": "2026-03-17"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-17"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERC-2027-STG": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-07-22"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-10-14"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2026-02-DISEASE-12": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-02-10"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-15"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2026-01-CLIMA-02": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-02-04"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-CBE-2026-IA-05": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-23"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-22"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "finep::https://www.finep.gov.br/e/chamada-publica/222684/721094": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "inovação",
+        "cronograma": [
+            {
+                "evento": "Data de publicação",
+                "data": "2017-05-07"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "finep::https://www.finep.gov.br/e/chamada-publica/222684/755605": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "inovação",
+        "cronograma": [
+            {
+                "evento": "Data de publicação",
+                "data": "2026-03-12"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-11-25"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "finep::https://www.finep.gov.br/e/chamada-publica/222684/754473": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "inovação",
+        "cronograma": [
+            {
+                "evento": "Data de publicação",
+                "data": "2026-02-06"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-11-30"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "finep::https://www.finep.gov.br/e/chamada-publica/222684/752980": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "inovação",
+        "cronograma": [
+            {
+                "evento": "Data de publicação",
+                "data": "2025-11-11"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2026-10-D6-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-06-04"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-10-08"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2026-01-TRANSFO-07": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-12"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2026-01-TRANSFO-10": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-12"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIE-2026-03-CONNECT-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-06-09"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-22"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2026-09-D4-08": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-05"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-15"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2026-10-D6-03": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-06-04"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-10-08"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2026-10-D6-02": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-06-04"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-10-08"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2026-01-DEMOCRACY-06": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-12"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2026-01-DEMOCRACY-03": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-12"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-EUROHPC-2026-NGC-04-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-06-02"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-30"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2026-01-CIRCBIO-11": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-17"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-17"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-CBE-2026-IA-04": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-23"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-22"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2026-03-WIDENING-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-01-13"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-24"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-EDCTP3-2026-DRPASCOALMOCUMBIPRIZE": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-27"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-02"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-EDCTP3-2026-OUTSFEMALESCIENTISTPRIZE": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-27"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-02"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-EDCTP3-2026-OUTSRESEARCHTEAMPRIZE": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-27"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-02"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-EDCTP3-2026-SCILEADERSHIPMANEUPRIZE": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-27"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-02"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-EDCTP3-2026-SCILEADERSHIPMANSSAPRIZE": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-27"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-02"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-EDCTP3-2026-SCILEADERSHIPWOMANEUPRIZE": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-27"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-02"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-EDCTP3-2026-SCILEADERSHIPWOMANSSAPRIZE": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-27"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-02"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-CHIPS-2026-FT3-IA": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-07-07"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-16"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-CHIPS-2026-FT1-IA": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-07-07"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-16"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-CHIPS-2026-FT2-IA": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-07-07"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-16"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-IHI-2026-13-two-stage-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-07-02"
+            },
+            {
+                "evento": "Prazo da fase 1",
+                "data": "2026-10-08"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2027-04-21"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-CHIPS-2026-IMAF-CSA": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-07-07"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-30"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2026-02-CANCER-07": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-02-10"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-15"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2026-01-FCT-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-06"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-11-05"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2026-01-CIRCBIO-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-17"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-17"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2026-01-CLIMA-06": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-02-04"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2026-GENDER-Prize-03": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-06-16"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-29"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2026-10-D6-06": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-06-04"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-10-08"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2026-09-D3-03": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-05"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-15"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2026-10-D2-03": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-06-04"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-10-08"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2026-04-CIT-NEB-B4P-CCRI-03": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-02-04"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-10-08"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2026-06-CLIMA-SOIL": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-02-04"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2026-03-OCEAN-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-02-04"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-EUROHPC-2026-PQC-06-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-06-02"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-30"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2026-05-SOIL-04": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-02-04"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2026-09-D4-02": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-05"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-15"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2026-01-TRANSFO-06": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-12"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2026-02-CANCER-02": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-02-10"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-15"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2026-FEM-STREAM-B-02": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-26"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-03"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2026-01-FCT-03": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-06"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-11-05"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2026-05-SOIL-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-02-04"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MSCA-2026-DN-01-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-28"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-11-24"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MSCA-2026-PF-01-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-09"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-09"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2026-01-DRS-02": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-06"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-11-05"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2026-01-CLIMA-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-02-04"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-EUROHPC-2026-NAPT-11-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-08-13"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-11-17"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2026-GENDER-Prize-02": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-06-16"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-29"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-EUROHPC-2026-NQKD-12-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-08-13"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-11-17"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2026-01-DRS-04": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-06"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-11-05"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2026-01-FCT-02": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-06"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-11-05"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2026-01-SSRI-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-06"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-11-05"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2026-01-TRANSFO-02": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-12"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2026-02-CANCER-03": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-02-10"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-15"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2026-SPACE-03-32": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-03-10"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-03"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2026-01-HERITAGE-07": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-12"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2026-01-FCT-06": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-06"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-11-05"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2026-09-D2-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-05"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-15"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "capes::https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/programa-aurora": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "capes::https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-no-pais/paep": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "extensão",
+        "cronograma": [
+            {
+                "evento": "Publicação do edital original no DOU",
+                "data": "2026-08-28"
+            },
+            {
+                "evento": "Alteração do edital (publicação desta versão)",
+                "data": "2026-09-30"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "finep::https://www.finep.gov.br/e/chamada-publica/222684/721681": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "inovação",
+        "cronograma": [
+            {
+                "evento": "Data de publicação",
+                "data": "2017-11-21"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2026-01-SSRI-03": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-06"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-11-05"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2026-01-BIODIV-03": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-17"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-17"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-EUROHPC-2026-QTI-13-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-08-13"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-11-17"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-EUROHPC-2026-QEXP-14-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-08-13"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-11-17"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-RAISE-2026-01-03": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-28"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-11-24"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2026-03-OCEAN-05": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-02-04"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2026-SPACE-03-11": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-03-10"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-03"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2026-01-BM-03": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-06"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-11-05"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2026-01-DEMOCRACY-05": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-12"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2026-04-WIDENING-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-23"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-24"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2026-09-D4-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-05"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-15"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2026-01-TRANSFO-09": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-12"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-CHIPS-2026-2-RIA": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-07-07"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-16"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2026-10-D6-09": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-06-04"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-10-08"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2026-01-HERITAGE-06": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-12"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EURATOM-LS-2026-01-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-23"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-15"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EURATOM-LS-2026-01-02": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-23"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-15"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2026-SPACE-03-61": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-03-10"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-03"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2026-01-INFRA-02": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-06"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-11-05"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "finep::https://www.finep.gov.br/e/chamada-publica/222684/752474": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "inovação",
+        "cronograma": [
+            {
+                "evento": "Data de publicação",
+                "data": "2025-04-07"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "finep::https://www.finep.gov.br/e/chamada-publica/222684/754098": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "inovação",
+        "cronograma": [
+            {
+                "evento": "Data de publicação",
+                "data": "2025-12-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2026-SPACE-03-82": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-03-10"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-03"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2026-SPACE-03-81": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-03-10"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-03"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2026-SPACE-03-86": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-03-10"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-03"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-CBE-2026-IAFlag-02": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-23"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-22"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-CBE-2026-RIA-02": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-23"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-22"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-CBE-2026-IAFlag-03": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-23"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-22"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2026-01-CLIMA-03": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-02-04"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-EUROHPC-2026-STAND-05-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-06-02"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-30"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2026-01-TRANSFO-08": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-12"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-EUROHPC-2026-SPT-10-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-08-13"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-11-17"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-CHIPS-2026-2-CSA": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-07-07"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-22"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EURATOM-LS-2026-01-06": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-23"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-15"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2026-01-CLIMA-07": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-02-04"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-CBE-2026-CSA-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-23"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-22"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2026-01-DEMOCRACY-07": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-12"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2026-01-CIRCBIO-08": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-17"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-17"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2026-10-D6-07": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-06-04"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-10-08"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2026-GENDER-Prize-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-06-16"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-29"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2026-01-DEMOCRACY-04": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-12"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2026-01-TRANSFO-03": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-12"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2026-01-DEMOCRACY-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-12"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2026-01-INFRA-03": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-06"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-11-05"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2026-01-WIDENING-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-23"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-24"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "capes::https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/estados-unidos/programa-capes-universidade-em-buffalo-capes-ub-professor-visitante": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Vigência da bolsa (período de financiamento para atividades no exterior)",
+                "data": "#INICIOBOLSA# a #FIMBOLSA# (formato a ser preenchido conforme instrumento de seleção)"
+            },
+            {
+                "evento": "Período de interstício (obrigatório após retorno ao Brasil, igual ao tempo de financiamento ou conforme normas do programa)",
+                "data": "texto original conforme normas do programa"
+            },
+            {
+                "evento": "Envio de comprovante de seguro-saúde e apólice à CAPES após chegada ao país de destino",
+                "data": "até 30 dias após chegada ao país de destino"
+            },
+            {
+                "evento": "Retorno ao Brasil após término da bolsa ou conclusão das atividades",
+                "data": "até 60 dias após término da concessão ou conclusão das atividades"
+            },
+            {
+                "evento": "Justificativas para resolução do termo (caso fortuito, força maior ou violação grave)",
+                "data": "até 30 dias corridos após ocorrência da situação"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIC-2026-PRIZE-ICAPITAL-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "inovação",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-05"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-08-04"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIC-2026-PRIZE-ICAPITAL-02": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "inovação",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-05"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-08-04"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2026-01-TRANSFO-04": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-12"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2026-01-INFRA-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-06"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-11-05"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2026-01-ZEROPOLLUTION-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-17"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-17"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2026-03-OCEAN-04": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-02-04"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EURATOM-LS-2026-01-05": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-23"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-15"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2026-01-HERITAGE-04": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-12"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-GH-EDCTP3-2026-03-SERP-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-01-14"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-02"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2026-04-CIT-02": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-02-04"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-10-08"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-EUROHPC-2026-TIPT-09-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-08-13"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-11-17"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2026-01-BIODIV-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-17"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-17"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2026-01-CIRCBIO-05": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-04-17"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-17"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2026-01-DEMOCRACY-02": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-12"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-23"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2026-09-D4-04": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-05-05"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-15"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
+    },
+    "horizon::https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2026-02-CANCER-01": {
+        "data_entrada": "2026-12-01T21:13:00.758Z",
+        "categoria": "pesquisa",
+        "cronograma": [
+            {
+                "evento": "Abertura das inscrições",
+                "data": "2026-02-10"
+            },
+            {
+                "evento": "Prazo para envio de propostas",
+                "data": "2026-09-15"
+            }
+        ],
+        "anunciado": true,
+        "notificacoes_enviadas": []
     }
 }
