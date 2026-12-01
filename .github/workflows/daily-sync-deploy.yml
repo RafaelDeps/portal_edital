@@ -3,10 +3,6 @@ name: Daily Data Sync and Deploy
 on:
   schedule:
     - cron: '0 0 * * *' # Every day at 00:00 UTC
-  push:
-    paths:
-      - 'data/*.json'
-      - 'registry/downloads_registry.json'
   workflow_dispatch: # Manual trigger
 
 permissions:
@@ -30,7 +26,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v5
         with:
-          node-version: 20
+          node-version: 22
           cache: 'npm'
 
       - name: Install dependencies

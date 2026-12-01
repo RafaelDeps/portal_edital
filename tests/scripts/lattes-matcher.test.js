@@ -3,6 +3,8 @@ import assert from 'node:assert/strict';
 import {
     buildManualProfile,
     decodeXmlBytes,
+    extractXmlFromZipBytes,
+    parseLattesText,
     parseLattesXml,
     rankEditais,
 } from '../../src/utils/lattesMatcher.js';
@@ -131,5 +133,39 @@ describe('lattesMatcher.js — parser XML e motor de compatibilidade', () => {
         assert.equal(ranked.length, 1);
         assert.equal(ranked[0].elegibilidadeStatus, 'atencao');
         assert.ok(ranked[0].motivos.some((m) => m.includes('exige titulação mínima de Doutorado')));
+    });
+
+    test('parseLattesText extrai titulação, áreas e palavras-chave de PDF/texto colado sem CPF ou e-mail', () => {
+        const sampleText = `
+            Fulano da Silva - CPF 123.456.789-00 - fulano@ifes.edu.br
+            Formação acadêmica/titulação
+            2020 - 2024 Doutorado em Ciência da Computação.
+            Áreas de atuação
+            1. Grande área: Ciências Exatas e da Terra / Área: Ciência da Computação / Subárea: Inteligência Artificial.
+            Palavras-chave: Aprendizado de Máquina; Saúde Digital; Visão Computacional.
+        `;
+        const profile = parseLattesText(sampleText, 'lattes_pdf');
+        assert.equal(profile.source, 'lattes_pdf');
+        assert.equal(profile.titulacao, 'doutorado');
+        assert.ok(profile.areas.some((a) => a.includes('Ciência da Computação')));
+        assert.ok(profile.palavrasChave.includes('Saúde Digital'));
+
+        const serialized = JSON.stringify(profile);
+        assert.equal(serialized.includes('123.456.789-00'), false);
+        assert.equal(serialized.includes('fulano@ifes.edu.br'), false);
+    });
+
+    test('extractXmlFromZipBytes detecta XML de erro do CNPq salvo como .zip e lê XML puro disfarçado', async () => {
+        const cnpqError = new TextEncoder().encode(
+            '<?xml version="1.0" encoding="ISO-8859-1"?><MENSAGEM><ERRO>Sessao expirada</ERRO></MENSAGEM>'
+        );
+        await assert.rejects(
+            () => extractXmlFromZipBytes(cnpqError),
+            /mensagem de erro/i
+        );
+
+        const rawXmlAsZip = new TextEncoder().encode(SAMPLE_LATTES_XML);
+        const extracted = await extractXmlFromZipBytes(rawXmlAsZip);
+        assert.ok(extracted.includes('<CURRICULO-VITAE'));
     });
 });
