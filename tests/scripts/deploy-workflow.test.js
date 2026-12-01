@@ -40,7 +40,9 @@ describe('deploy.yml — GitHub Pages publication contract (US1)', () => {
         assert.ok(onSection.includes("'tests/**'"));
     });
 
-    test('uses Node 22, deterministic npm ci and executes all quality gates in safe order', () => {
+    test('uses Node 22, ubuntu-24.04 for Playwright compatibility, deterministic npm ci and executes all quality gates in safe order', () => {
+        const buildJob = getSection(deployWorkflow, /^  build:/m, /^  deploy:/m);
+        assert.match(buildJob, /runs-on:\s*ubuntu-24\.04\b/);
         assert.match(deployWorkflow, /node-version:\s*22\b/);
         assert.match(deployWorkflow, /run:\s*npm ci\b/);
         assert.equal(deployWorkflow.includes('run: npm install'), false, 'deploy.yml should use npm ci instead of npm install');
