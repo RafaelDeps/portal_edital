@@ -161,6 +161,29 @@ export function validateEditalObject(data, fileName = '<memory>') {
         }
     }
 
+    if (data.fonte_comunidade !== undefined && data.fonte_comunidade !== null) {
+        if (!isPlainObject(data.fonte_comunidade)) {
+            addError('fonte_comunidade', 'Campo opcional fonte_comunidade deve ser um objeto ou null.');
+        } else {
+            const fc = data.fonte_comunidade;
+            if (typeof fc.dominio !== 'string' || fc.dominio.trim() === '') {
+                addError('fonte_comunidade.dominio', 'Campo dominio de fonte_comunidade deve ser uma string não vazia.');
+            }
+            if (typeof fc.instituicao !== 'string' || fc.instituicao.trim() === '') {
+                addError(
+                    'fonte_comunidade.instituicao',
+                    'Campo instituicao de fonte_comunidade deve ser uma string não vazia.'
+                );
+            }
+            if (!isValidHttpUrl(fc.pagina_editais)) {
+                addError(
+                    'fonte_comunidade.pagina_editais',
+                    'Campo pagina_editais de fonte_comunidade deve ser uma URL válida com protocolo http:// ou https://.'
+                );
+            }
+        }
+    }
+
     return errors;
 }
 

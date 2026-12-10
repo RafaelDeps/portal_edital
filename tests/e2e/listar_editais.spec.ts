@@ -73,5 +73,32 @@ test.describe('Portal de Editais - Listagem', () => {
             }
         }
     });
+
+    test('Indicação "acompanhado em <domínio>" aparece apenas quando fonte_comunidade está preenchido', async ({ page }) => {
+        const badges = page.locator('[data-testid="edital-fonte-comunidade"]');
+        const badgeCount = await badges.count();
+
+        for (let i = 0; i < badgeCount; i++) {
+            const badge = badges.nth(i);
+            await expect(badge).toContainText(/acompanhado em \S+/i);
+            const link = badge.locator('a');
+            await expect(link).toHaveAttribute('target', '_blank');
+            const rel = (await link.getAttribute('rel')) || '';
+            expect(rel).toContain('noopener');
+            expect(rel).toContain('noreferrer');
+            const href = (await link.getAttribute('href')) || '';
+            expect(href).toMatch(/^https?:\/\//);
+        }
+
+        const cardsWithoutBadge = page.locator(
+            '[data-testid="edital-card"]:not(:has([data-testid="edital-fonte-comunidade"]))'
+        );
+        const withoutCount = await cardsWithoutBadge.count();
+        for (let i = 0; i < Math.min(withoutCount, 3); i++) {
+            await expect(
+                cardsWithoutBadge.nth(i).locator('[data-testid="edital-fonte-comunidade"]')
+            ).toHaveCount(0);
+        }
+    });
 });
 

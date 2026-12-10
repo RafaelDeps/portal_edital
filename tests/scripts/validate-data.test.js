@@ -226,6 +226,63 @@ describe('validate-data.js schema validation', () => {
             ]
         );
     });
+
+    test('accepts optional/nullable fonte_comunidade with fonte_key and tags and rejects malformed ones', () => {
+        const validComunidade = makeValidEdital({
+            fonte_key: 'comunidade',
+            tags: ['pesquisa', 'indicação da comunidade'],
+            fonte_comunidade: {
+                dominio: 'www.ufmg.br',
+                instituicao: 'UNIVERSIDADE FEDERAL DE MINAS GERAIS',
+                pagina_editais: 'https://www.ufmg.br/prpq/editais/',
+            },
+        });
+        assert.deepEqual(validateEditalObject(validComunidade, 'fc-ok.json'), []);
+
+        const nullComunidade = makeValidEdital({
+            fonte_key: 'comunidade',
+            tags: ['indicação da comunidade'],
+            fonte_comunidade: null,
+        });
+        assert.deepEqual(validateEditalObject(nullComunidade, 'fc-null.json'), []);
+
+        const missingComunidade = makeValidEdital({
+            fonte_key: 'comunidade',
+            tags: ['indicação da comunidade'],
+        });
+        delete missingComunidade.fonte_comunidade;
+        assert.deepEqual(validateEditalObject(missingComunidade, 'fc-missing.json'), []);
+
+        assert.deepEqual(
+            validateEditalObject(makeValidEdital({ fonte_comunidade: 'www.ufmg.br' }), 'fc-str.json').map(
+                (e) => `${e.file}:${e.field}`
+            ),
+            ['fc-str.json:fonte_comunidade']
+        );
+
+        assert.deepEqual(
+            validateEditalObject(makeValidEdital({ fonte_comunidade: [] }), 'fc-arr.json').map(
+                (e) => `${e.file}:${e.field}`
+            ),
+            ['fc-arr.json:fonte_comunidade']
+        );
+
+        const badSubfields = makeValidEdital({
+            fonte_comunidade: {
+                dominio: '   ',
+                instituicao: '',
+                pagina_editais: 'javascript:alert(1)',
+            },
+        });
+        assert.deepEqual(
+            validateEditalObject(badSubfields, 'fc-bad.json').map((e) => `${e.file}:${e.field}`),
+            [
+                'fc-bad.json:fonte_comunidade.dominio',
+                'fc-bad.json:fonte_comunidade.instituicao',
+                'fc-bad.json:fonte_comunidade.pagina_editais',
+            ]
+        );
+    });
 });
 
 describe('daily-sync-deploy.yml workflow order and naming', () => {

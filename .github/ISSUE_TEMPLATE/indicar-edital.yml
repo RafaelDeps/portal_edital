@@ -36,6 +36,15 @@ body:
     validations:
       required: false
 
+  - type: input
+    id: pagina_editais
+    attributes:
+      label: Página de editais da instituição (opcional)
+      description: Se souber, cole o link da página onde a instituição publica todos os editais. Com ela, o portal passa a acompanhar os próximos editais dessa instituição.
+      placeholder: https://www.instituicao.br/editais
+    validations:
+      required: false
+
   - type: textarea
     id: observacoes
     attributes:

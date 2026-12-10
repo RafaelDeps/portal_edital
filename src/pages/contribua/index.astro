@@ -119,6 +119,30 @@ const repo = "https://github.com/RafaelDeps/portal_edital";
 
           <div>
             <label
+              for="indicar-pagina-editais"
+              class="block text-sm font-semibold text-primary-900 dark:text-white mb-1.5"
+            >
+              Página de editais da instituição <span class="text-xs font-normal text-primary-500 dark:text-primary-400">(opcional)</span>
+            </label>
+            <input
+              id="indicar-pagina-editais"
+              name="pagina_editais"
+              type="url"
+              data-testid="indicar-pagina-editais"
+              placeholder="https://www.instituicao.br/editais"
+              aria-describedby="indicar-pagina-editais-ajuda"
+              class="w-full rounded-xl border border-primary-300 dark:border-primary-700 bg-white dark:bg-slate-900 px-4 py-2.5 text-primary-900 dark:text-white placeholder:text-primary-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-cta-500"
+            />
+            <p
+              id="indicar-pagina-editais-ajuda"
+              class="mt-1.5 text-xs text-primary-600 dark:text-primary-400"
+            >
+              Se souber, cole o link da página onde a instituição publica todos os editais. Com ela, o portal passa a acompanhar os próximos editais dessa instituição.
+            </p>
+          </div>
+
+          <div>
+            <label
               for="indicar-observacoes"
               class="block text-sm font-semibold text-primary-900 dark:text-white mb-1.5"
             >
@@ -291,6 +315,7 @@ const repo = "https://github.com/RafaelDeps/portal_edital";
   const linkInput = document.getElementById("indicar-link-oficial") as HTMLInputElement | null;
   const orgaoInput = document.getElementById("indicar-orgao") as HTMLInputElement | null;
   const prazoInput = document.getElementById("indicar-prazo") as HTMLInputElement | null;
+  const paginaEditaisInput = document.getElementById("indicar-pagina-editais") as HTMLInputElement | null;
   const obsInput = document.getElementById("indicar-observacoes") as HTMLTextAreaElement | null;
   const errorBox = document.getElementById("indicar-erro");
   const githubLink = document.getElementById("indicar-github-link") as HTMLAnchorElement | null;
@@ -300,6 +325,7 @@ const repo = "https://github.com/RafaelDeps/portal_edital";
       link_oficial: linkInput?.value ?? "",
       orgao: orgaoInput?.value ?? "",
       prazo: prazoInput?.value ?? "",
+      pagina_editais: paginaEditaisInput?.value ?? "",
       observacoes: obsInput?.value ?? "",
     };
   }
@@ -313,7 +339,7 @@ const repo = "https://github.com/RafaelDeps/portal_edital";
     }
   }
 
-  [linkInput, orgaoInput, prazoInput, obsInput].forEach((el) => {
+  [linkInput, orgaoInput, prazoInput, paginaEditaisInput, obsInput].forEach((el) => {
     el?.addEventListener("input", () => {
       updateLinkPreview();
       if (errorBox && !errorBox.classList.contains("hidden")) {
@@ -323,6 +349,7 @@ const repo = "https://github.com/RafaelDeps/portal_edital";
           errorBox.textContent = "";
           linkInput?.removeAttribute("aria-invalid");
           orgaoInput?.removeAttribute("aria-invalid");
+          paginaEditaisInput?.removeAttribute("aria-invalid");
         }
       }
     });
@@ -335,6 +362,7 @@ const repo = "https://github.com/RafaelDeps/portal_edital";
 
     linkInput?.setAttribute("aria-invalid", validation.errors.link_oficial ? "true" : "false");
     orgaoInput?.setAttribute("aria-invalid", validation.errors.orgao ? "true" : "false");
+    paginaEditaisInput?.setAttribute("aria-invalid", validation.errors.pagina_editais ? "true" : "false");
 
     if (!validation.valid) {
       const messages = Object.values(validation.errors);
@@ -346,6 +374,8 @@ const repo = "https://github.com/RafaelDeps/portal_edital";
         linkInput?.focus();
       } else if (validation.errors.orgao) {
         orgaoInput?.focus();
+      } else if (validation.errors.pagina_editais) {
+        paginaEditaisInput?.focus();
       }
       return;
     }

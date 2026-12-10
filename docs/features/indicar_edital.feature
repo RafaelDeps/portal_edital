@@ -9,7 +9,7 @@ Feature: Indicação de editais pela comunidade
 
   Scenario: Visualizar o formulário "Indicar edital" e o aviso de privacidade (LGPD)
     When a página for carregada
-    Then devo ver a seção "Indicar edital" com campos para link oficial, órgão, prazo opcional e observações opcionais
+    Then devo ver a seção "Indicar edital" com campos para link oficial, órgão, prazo opcional, página de editais da instituição (opcional) e observações opcionais
     And devo visualizar um aviso claro de privacidade orientando a não informar dados pessoais
     And não devem existir campos solicitando nome pessoal, e-mail, telefone ou CPF
 
@@ -21,6 +21,14 @@ Feature: Indicação de editais pela comunidade
     When preencho o link oficial com "https://fapes.es.gov.br/edital-2026"
     And preencho o órgão com "FAPES"
     And preencho o prazo com "15/12/2026"
+    And preencho a página de editais da instituição com "https://fapes.es.gov.br/editais"
     And preencho as observações com "Edital de pesquisa aplicada"
     And submeto o formulário "Indicar edital"
     Then o portal deve gerar uma URL para o template "indicar-edital.yml" com label "indicacao-edital" e todos os campos pré-preenchidos
+
+  Scenario: Permitir envio sem preencher a página de editais da instituição (opcional)
+    When preencho o link oficial com "https://cnpq.br/chamada-1"
+    And preencho o órgão com "CNPq"
+    And deixo a página de editais da instituição em branco
+    And submeto o formulário "Indicar edital"
+    Then o portal deve gerar a URL pré-preenchida normalmente sem exigir o campo opcional
