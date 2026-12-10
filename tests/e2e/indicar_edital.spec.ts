@@ -14,6 +14,7 @@ test.describe('Portal de Editais - Indicar edital', () => {
         await expect(page.getByTestId('indicar-link-oficial')).toBeVisible();
         await expect(page.getByTestId('indicar-orgao')).toBeVisible();
         await expect(page.getByTestId('indicar-prazo')).toBeVisible();
+        await expect(page.getByTestId('indicar-pagina-editais')).toBeVisible();
         await expect(page.getByTestId('indicar-observacoes')).toBeVisible();
         await expect(page.getByTestId('indicar-link-direto')).toHaveAttribute(
             'href',
@@ -38,6 +39,11 @@ test.describe('Portal de Editais - Indicar edital', () => {
         await page.getByTestId('indicar-link-oficial').fill('https://fapes.es.gov.br/edital-2026');
         await page.getByTestId('indicar-orgao').fill('FAPES');
         await page.getByTestId('indicar-prazo').fill('15/12/2026');
+        await page.getByTestId('indicar-pagina-editais').fill('invalid-url');
+        await page.getByTestId('indicar-submit').click();
+        await expect(page.getByTestId('indicar-erro')).toBeVisible();
+
+        await page.getByTestId('indicar-pagina-editais').fill('https://fapes.es.gov.br/editais');
         await page.getByTestId('indicar-observacoes').fill('Edital de pesquisa aplicada');
         await page.getByTestId('indicar-submit').click();
 
@@ -53,6 +59,7 @@ test.describe('Portal de Editais - Indicar edital', () => {
         expect(parsed.searchParams.get('link_oficial')).toBe('https://fapes.es.gov.br/edital-2026');
         expect(parsed.searchParams.get('orgao')).toBe('FAPES');
         expect(parsed.searchParams.get('prazo')).toBe('15/12/2026');
+        expect(parsed.searchParams.get('pagina_editais')).toBe('https://fapes.es.gov.br/editais');
         expect(parsed.searchParams.get('observacoes')).toBe('Edital de pesquisa aplicada');
     });
 });

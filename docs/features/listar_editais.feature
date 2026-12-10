@@ -21,3 +21,8 @@ Feature: Listagem de Editais
     When digito "pesquisa" na barra de busca
     Then a lista de editais deve ser atualizada para mostrar apenas os resultados que contêm "pesquisa" no título, descrição ou órgão
     And a URL deve ser atualizada para conter o parâmetro de busca correspondente
+
+  Scenario: Exibir link "acompanhado em <domínio>" apenas para editais com fonte da comunidade
+    When a página for carregada
+    Then editais com "fonte_comunidade" preenchido devem exibir "acompanhado em <domínio>" como link externo seguro para a página de editais da instituição
+    And editais com "fonte_comunidade" nulo ou ausente não devem exibir essa indicação

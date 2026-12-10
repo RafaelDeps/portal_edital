@@ -2,6 +2,7 @@
 import type { CollectionEntry } from "astro:content";
 import { getCategoryLabel } from "../utils/category.js";
 import { formatProximaEtapa, formatShortDate } from "../utils/chamadas.js";
+import { formatFonteComunidade } from "../utils/fonteComunidade.js";
 
 interface Props {
     edital: CollectionEntry<"editais">;
@@ -11,6 +12,7 @@ const { edital } = Astro.props;
 const { data, id } = edital;
 const categoryLabel = getCategoryLabel(data.categoria);
 const proximaEtapa = formatProximaEtapa(data.proxima_etapa);
+const fonteComunidade = formatFonteComunidade(data.fonte_comunidade);
 
 const statusColors: Record<string, string> = {
     aberto: "bg-emerald-100 text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-400 border-emerald-200 dark:border-emerald-500/20",
@@ -104,6 +106,26 @@ const statusColors: Record<string, string> = {
                                 {" "}({proximaEtapa.dataFormatada})
                             </span>
                         )}
+                    </span>
+                </div>
+            )
+        }
+        {
+            fonteComunidade && (
+                <div
+                    class="flex items-center justify-between gap-2 pt-2 border-t border-primary-100/70 dark:border-white/5 text-[11px]"
+                    data-testid="edital-fonte-comunidade"
+                >
+                    <span class="text-primary-600 dark:text-primary-300 truncate">
+                        acompanhado em{" "}
+                        <a
+                            href={fonteComunidade.href}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="relative z-10 font-semibold text-cta-700 dark:text-cta-400 underline hover:no-underline focus:outline-none focus-visible:ring-2 focus-visible:ring-cta-500 rounded break-all"
+                        >
+                            {fonteComunidade.dominio}
+                        </a>
                     </span>
                 </div>
             )

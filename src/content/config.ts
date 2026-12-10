@@ -33,6 +33,19 @@ const editais = defineCollection({
       areas_conhecimento: z.array(z.string()).optional(),
       requisitos_resumo: z.string().optional(),
     }).nullable().optional().default(null),
+    fonte_key: z.string().optional(),
+    fonte_comunidade: z.object({
+      dominio: z.string().trim().min(1),
+      instituicao: z.string().trim().min(1),
+      pagina_editais: z.string().url().refine((value) => {
+        try {
+          const parsed = new URL(value);
+          return parsed.protocol === 'http:' || parsed.protocol === 'https:';
+        } catch {
+          return false;
+        }
+      }, { message: 'pagina_editais deve usar protocolo http:// ou https://' }),
+    }).nullable().optional().default(null),
     tags: z.array(z.string()).optional(),
   }).transform((data) => ({
     ...data,
